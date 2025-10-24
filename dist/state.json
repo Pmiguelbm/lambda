@@ -1,0 +1,7 @@
+{
+    "baseUrl":  "http://localhost:4566/restapis/yse0xufymx/prod/_user_request_",
+    "apiId":  "yse0xufymx",
+    "region":  "us-east-1",
+    "stage":  "prod",
+    "account":  "000000000000"
+}

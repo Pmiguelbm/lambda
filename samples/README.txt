@@ -1,0 +1,1 @@
+Arquivos de exemplo para teste vão aqui. O script test.ps1 cria hello.txt automaticamente.
